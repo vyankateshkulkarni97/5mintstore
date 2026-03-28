@@ -1,0 +1,6 @@
+.venv 
+venv/ 
+user-service/venv/ 
+node_modules/ 
+venv/ 
+user-service/venv/ 
